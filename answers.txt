@@ -1,0 +1,3 @@
+Q1: `package` needs `test` to run successfully. If `test` fails, `package` will not run.
+Q2: Continuous Delivery automatically builds, tests, and prepares code for release. Continuous Deployment does all of that and automatically releases code into production.
+Q3: Jenkins is FOSS and uses a self-hosted server, and GitHub Actions is not free and requires GitHub usage.
